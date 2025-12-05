@@ -1,0 +1,8 @@
+Place images here before deploy:
+- /public/logo.png (small square logo)
+- /public/logo-on-dark.png (logo with white/transparent background suitable for dark hero)
+- /public/projects/line.jpg
+- /public/projects/light.jpg
+- /public/projects/smoke.jpg
+
+If you only have the PNG you uploaded here, name it logo-on-dark.png and put it in /public.
